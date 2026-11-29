@@ -1,0 +1,43 @@
+{
+	"clientAccount": "1234567",
+	"cashAccountType": "ABC",
+	"numberOfResults": null,
+	"CashAccountMovementsFilters": [
+		{
+			"name": "SEARCH_A",
+			"value": null
+		},
+		{
+			"name": "SEARCH_B",
+			"value": null
+		},
+		{
+			"name": "SEARCH_C",
+			"value": null
+		},
+		{
+			"name": "SEARCH_D",
+			"value": null
+		},
+		{
+			"name": "SEARCH_E",
+			"value": null
+		},
+		{
+			"name": "SEARCH_F",
+			"value": null
+		},
+		{
+			"name": "SEARCH_G",
+			"value": null
+		},
+		{
+			"name": "SEARCH_H",
+			"value": null
+		},
+		{
+			"name": "SEARCH_I",
+			"value": null
+		}
+	]
+}
